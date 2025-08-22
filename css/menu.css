@@ -1,0 +1,79 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+.inner {
+  width: 100%;
+  max-width: 960px;
+  margin: auto;
+  background-color: rgb(245, 245, 197);
+}
+.hearder {
+  height: 71px;
+  background-color: palevioletred;
+}
+.hearder .inner {
+  height: 71px;
+
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
+.hearder .inner h3 {
+  width: 20%;
+  text-align: center;
+  line-height: 4;
+}
+.tab-nav {
+  height: 71px;
+  display: flex;
+  width: 70%;
+  text-align: center;
+}
+.tab-nav > li {
+  width: calc(100% / 5);
+}
+.tab-nav > li > a {
+  position: relative;
+  /* padding: 20px 0; */
+  background-color: antiquewhite;
+  width: 100%;
+  line-height: 71px;
+  display: block;
+}
+.tab-nav > li > a:hover,
+.tab-nav > li > a.active {
+  background-color: aliceblue;
+  color: black;
+}
+/* popup */
+.popup-btn .inner {
+  position: relative;
+}
+.popup-btn .inner a {
+  position: absolute;
+  right: 0;
+  top: 0;
+  /* line-height: 16px; */
+  background-color: rgb(209, 214, 199);
+  display: block;
+  width: 100px;
+  padding: 30 10px;
+  text-align: center;
+}
+.popup-btn .inner a::after {
+  content: "🔼 close";
+}
+.popup-btn .inner a.active::after {
+  content: "🔽open";
+}

@@ -1,0 +1,30 @@
+@charset "utf-8";
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+color:#333}
+.tab-btn{
+    padding: 10px;
+    cursor: pointer;
+    background-color: antiquewhite;
+}
+.tab-btn.active{
+    background-color: rgb(14, 9, 2);
+    color: azure;
+    font-weight: bold;
+}
+.tab-con{
+    padding: 20px;
+    border: 1px solid #333;
+    display: none;
+}
+.tab-con.active{
+    display: block;
+}
